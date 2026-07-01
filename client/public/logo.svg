@@ -1,0 +1,73 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  viewBox="0 0 512 512"
+  width="200"
+  height="200"
+>
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="100%" stop-color="#4F46E5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <circle
+    cx="256"
+    cy="256"
+    r="220"
+    fill="url(#grad)"
+  />
+
+  <!-- Bridge -->
+  <path
+    d="M130 285
+       Q256 170 382 285"
+    fill="none"
+    stroke="white"
+    stroke-width="18"
+    stroke-linecap="round"
+  />
+
+  <!-- Bridge Pillars -->
+  <line
+    x1="180"
+    y1="285"
+    x2="180"
+    y2="350"
+    stroke="white"
+    stroke-width="12"
+  />
+
+  <line
+    x1="256"
+    y1="245"
+    x2="256"
+    y2="350"
+    stroke="white"
+    stroke-width="12"
+  />
+
+  <line
+    x1="332"
+    y1="285"
+    x2="332"
+    y2="350"
+    stroke="white"
+    stroke-width="12"
+  />
+
+  <!-- W -->
+  <path
+    d="M150 130
+       L185 250
+       L230 165
+       L282 250
+       L325 130"
+    fill="none"
+    stroke="white"
+    stroke-width="24"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
